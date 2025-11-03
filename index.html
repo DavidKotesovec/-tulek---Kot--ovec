@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Útulek</title>
+</head>
+<body>
+    <form action="https://formsubmit.co/dkotesovec@spskt.cz" method="POST" enctype="multipart/form-data">
+        <label>Jméno zvířete</label>
+        <input type="text" name="Jméno zvířete" pattern="^\p{L}+$" title="Pouze písmena (včetně diakritiky a cizích znaků)">
+        <br>
+        <br>
+        <label>Druh zvířete</label>
+        <select name="Druh zvířete" required>
+            <option>Pes</option>
+            <option>Kočka</option>
+            <option>Křeček</option>
+            <option>Andulka</option>
+            <option>Želva</option>
+        </select>
+        <br>
+        <br>
+        <label>Věk zvířete</label>
+        <input type="number" name="Věk zvířete" min="0" max="20">
+        <br>
+        <br>
+        <label>Pohlaví</label>
+        <br>
+        <input type="radio" name="Pohlaví" required>Samec
+        <input type="radio" name="Pohlaví" required>Samice
+        <br>
+        <br>
+        <label>Barva zvířete</label>
+        <input type="color" name="Barva zvířete" required>
+        <br>
+        <br>
+        <label>Povaha zvířete</label>
+        <select name="Povaha zvířete" required>
+            <option>Klidná</option>
+            <option>Hravá</option>
+            <option>Aggresivní</option>
+        </select>
+        <br>
+        <br>
+        <label>Přijetí do útulku</label>
+        <input type="week" name="Přijetí do útulku">
+        <br>
+        <br>
+        <label>Fotografie zvířete</label>
+        <input type="file" name="Fotografie zvířete" accept="image/png, image/jpeg, image/webp">
+        <br>
+        <br>
+        <button type="submit">Odeslat</button>
+    </form>
+</body>
+</html>
